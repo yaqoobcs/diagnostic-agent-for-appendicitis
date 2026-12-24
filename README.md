@@ -1,4 +1,4 @@
-# Language Model Diagnostic Agent for Paediatric Appendicitis
+# Diagnostic Agent for Paediatric Appendicitis
 
 
 ## Notebooks

@@ -32,5 +32,5 @@ The models run locally with [Ollama](https://ollama.com):
 
 Energy is read from the energy counter of an NVIDIA graphics card through NVML, so notebooks 02 to 06 need an NVIDIA card. 
 
-Python packages: pandas, numpy, scikit-learn and openpyxl.
+Python packages: pandas, numpy, and scikit-learn.
 

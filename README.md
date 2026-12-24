@@ -1,4 +1,4 @@
-# Language Model Diagnostic Agents with a Structured Verifier for Paediatric Appendicitis
+# Language Model Diagnostic Agent for Paediatric Appendicitis
 
 
 ## Notebooks

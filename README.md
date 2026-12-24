@@ -3,9 +3,7 @@
 
 ## Notebooks
 
-Run them in this order.
-
-| Notebook | What it does |
+| Notebook |Detail |
 |---|---|
 | 01_clean_and_split | Matches the columns of the two hospitals, corrects wrong values and splits the children into practice, setting, first test (Regensburg) and final test (Düsseldorf) sets |
 | 02_diagnostic_agent | The diagnoser (Qwen3.5-4B or MedGemma-2-E4B) asks for tests and gives a diagnosis, a confidence score and its evidence |

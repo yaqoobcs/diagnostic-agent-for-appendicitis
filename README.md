@@ -1,7 +1,5 @@
 # Diagnostic Agent for Paediatric Appendicitis
 
-## Notebooks
-
 | Notebook | Detail |
 |---|---|
 | 01_clean_and_split | Matches the columns of the two hospitals, corrects wrong values and splits the children into practice, setting, first test (Regensburg) and final test (Düsseldorf) sets |
